@@ -24,6 +24,8 @@ claude plugin marketplace add bex-co/bex-plugin-claude-code
 claude plugin install bex@bex-plugins
 ```
 
+If you already added `bex-plugins` from `bex-co/bex`, run `claude plugin marketplace remove bex-plugins` first, which also uninstalls the plugin: Claude Code keeps one source per marketplace name.
+
 ## Requirements
 
 The `bex blueprints validate` suggestion needs the bex CLI (https://bex.co/docs/cli#install-bex) and `bex login`. The hook needs `jq`; without it, it stays silent.
